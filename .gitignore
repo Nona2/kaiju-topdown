@@ -1,0 +1,5 @@
+# Godot cache (rebuilt on import)
+.godot/
+# Temporary test scripts
+_t.gd
+_t.gd.uid
