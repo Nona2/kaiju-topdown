@@ -3,3 +3,6 @@
 # Temporary test scripts
 _t.gd
 _t.gd.uid
+# LibreOffice / Office lock files
+.~lock.*#
+~$*
